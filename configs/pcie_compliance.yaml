@@ -1,0 +1,10 @@
+standard: "PCIe Gen4 / Gen5"
+profiles:
+  - name: "PCIe_Gen4_x16"
+    gt_per_sec: 16.0
+    max_tj_ps: 15.0
+    min_return_loss_db: 10.0
+  - name: "PCIe_Gen5_x16"
+    gt_per_sec: 32.0
+    max_tj_ps: 9.5
+    min_return_loss_db: 12.0
