@@ -1,0 +1,12 @@
+stages:
+  - hil_compliance
+test_scpi_suite:
+  stage: hil_compliance
+  image: python:3.11-slim
+  script:
+    - pip install -r requirements.txt
+    - pytest -v --junitxml=reports/scpi_junit.xml
+  artifacts:
+    when: always
+    reports:
+      junit: reports/scpi_junit.xml
