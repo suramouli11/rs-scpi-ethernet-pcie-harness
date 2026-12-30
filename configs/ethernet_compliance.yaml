@@ -1,0 +1,17 @@
+standard: "IEEE 802.3 (25G/100G/400G)"
+profiles:
+  - name: "25GBASE-CR"
+    lane_rate_gbps: 25.78
+    max_ber: 1.0e-12
+    min_eye_height_mv: 55.0
+    max_jitter_ps: 4.5
+  - name: "100GBASE-KR4"
+    lane_rate_gbps: 25.78
+    max_ber: 1.0e-12
+    min_eye_height_mv: 48.0
+    max_jitter_ps: 4.0
+  - name: "400GBASE-DR4"
+    lane_rate_gbps: 53.125
+    max_ber: 2.4e-4
+    min_eye_height_mv: 35.0
+    max_jitter_ps: 3.2
